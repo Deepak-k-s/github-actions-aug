@@ -10,7 +10,7 @@ name: CI/CD Pipeline for node app
     
 jobs:
   build:
-    runs-on: dee
+    runs-on: self-hosted
 
     steps:
       - name: Checkout code
